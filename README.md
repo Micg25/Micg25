@@ -43,4 +43,4 @@ I am a developer based in **Catania, Italy**. I'm passionate about Cybersecurity
 ---
 
 ### 🔭 Working on
-* 🌱 I’m currently doing my Erasmus at the University of West Bohemia in Pilsen (CZ).
+* 🌱 I’m currently doing my second Erasmus at the University of West Bohemia in Pilsen (CZ).
