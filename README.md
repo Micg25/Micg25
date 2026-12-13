@@ -43,4 +43,4 @@ I am a developer based in **Catania, Italy**. I'm passionate about Cybersecurity
 ---
 
 ### 🔭 Working on
-* 🌱 I’m currently participating in the CyberChallenge CTF training, i’m learning Vulnerability Assessment and Penetration Testing. At the same time, I’m studying Distributed Systems Engineering and developing a Java project using Maven that processes Spotify user data to generate statistics based on streaming history, applying design patterns for distributed systems.
+* 🌱 I’m currently doing my Erasmus at the University of West Bohemia in Pilsen (CZ).
